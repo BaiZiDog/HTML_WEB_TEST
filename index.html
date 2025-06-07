@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025级班级网站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+        }
+        
+        /* 导航栏样式 */
+        .navbar {
+            background: linear-gradient(135deg, #1e5799 0%, #207cca 100%);
+            display: flex;
+            align-items: center;
+            padding: 0 30px;
+            height: 70px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            margin-right: 40px;
+        }
+        
+        .class-logo {
+            width: 50px;
+            height: 50px;
+            background-color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+        
+        .logo-text {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        
+        .tabs {
+            display: flex;
+            height: 100%;
+        }
+        
+        .tab {
+            padding: 0 25px;
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            transition: all 0.3s;
+            position: relative;
+        }
+        
+        .tab:hover {
+            color: white;
+            background-color: rgba(255,255,255,0.1);
+        }
+        
+        .tab.active {
+            color: white;
+            background-color: rgba(255,255,255,0.2);
+        }
+        
+        .tab.active:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: #ffcc00;
+        }
+        
+        /* 内容区域 */
+        .content {
+            padding: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <div class="class-logo">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="#1e5799" stroke-width="2"/>
+                    <path d="M12 16V16.01M12 8V12" stroke="#1e5799" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </div>
+            <div class="logo-text">2025级1班</div>
+        </div>
+        
+        <div class="tabs">
+            <a href="#" class="tab active">首页</a>
+            <a href="#" class="tab">班级动态</a>
+            <a href="#" class="tab">学习资源</a>
+            <a href="#" class="tab">相册</a>
+            <a href="#" class="tab">关于我们</a>
+        </div>
+    </nav>
+    
+    <!-- 内容区域 -->
+    <div class="content">
+        <h1>欢迎来到2025级1班官方网站</h1>
+        <p>这里是班级信息共享平台，您可以查看最新班级动态、学习资源和活动照片。</p>
+    </div>
+</body>
+</html>
